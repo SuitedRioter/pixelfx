@@ -18,10 +18,16 @@ make good ones.
 
 ## Before anything
 
-1. Work in a pixelfx checkout. If the working directory has no `tools/render.mjs`, clone one next to the
-   project: `git clone https://github.com/patch-gg/pixelfx`. No install step: the tools use only Node.
-2. Check it runs: `node tools/render.mjs fire/torch` writes `records/fire/torch/contact.png`. Open that PNG with
-   your image-reading tool. That contact sheet is how you see every effect from now on.
+The installed plugin bundles the library and tools. Its root is two directories above this `SKILL.md`.
+The commands below assume a writable pixelfx checkout and Node.js 18 or newer.
+
+- In a pixelfx checkout, run the commands from its root.
+- To find or export a bundled effect from another project, run Node with the absolute path to the installed
+  tool. For example, `node "<plugin-root>/tools/render.mjs" fire/torch --out records` writes
+  `records/fire/torch/contact.png` in the current project. Open the contact sheet to inspect the frames.
+- To author effects or render character acts, copy the bundled `src/`, `tools/`, `docs/`,
+  `package.json`, `LICENSE` and `NOTICE.md` into a new directory in the project. Run the commands from that
+  working copy so drafts and previews stay in the project.
 
 ## 1. Look for an existing effect first
 

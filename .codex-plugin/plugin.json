@@ -1,0 +1,20 @@
+{
+  "name": "pixelfx",
+  "version": "0.3.1",
+  "description": "Create and recolor pixel art effects, preview animations and export sprite sheets for game engines.",
+  "author": {
+    "name": "Patch",
+    "url": "https://patch.gg"
+  },
+  "homepage": "https://github.com/SuitedRioter/pixelfx/tree/codex#the-skill",
+  "repository": "https://github.com/SuitedRioter/pixelfx",
+  "license": "MIT",
+  "keywords": ["pixel-art", "vfx", "effects", "animation", "sprite-sheet", "gamedev", "canvas", "godot", "unity", "phaser"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "pixelfx",
+    "shortDescription": "Create pixel art effects and export sprite sheets for games.",
+    "category": "Developer Tools",
+    "defaultPrompt": "Preview a frost nova and export it as a sprite sheet for Godot."
+  }
+}
