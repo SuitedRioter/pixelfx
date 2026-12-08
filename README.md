@@ -6,7 +6,7 @@
 
 **<!-- count -->244<!-- /count --> pixel art effects and animations, every one a small piece of code.** Fire,
 explosions, magic, weather, UI, pickups, critters and more. Play them live, recolor and mirror them, drop them into
-a browser game, or export sprite sheets for any engine. The pixelfx plugin gives Codex the tools to draft new
+a browser game, or export sprite sheets for any engine. The pixelfx plugin gives Antigravity the tools to draft new
 effects, render previews and refine the animation frame by frame.
 
 Every effect that involves a character is **acted out**: he winds up, lets go, freezes on contact and recovers, and a
@@ -153,19 +153,23 @@ The body is yours to use too: `skeleton(pose)` gives you every joint of a pose i
 
 ## the skill.
 
-This repository is a Codex plugin marketplace. The `pixelfx` plugin includes the skill, effect library and
+This repository is an Antigravity plugin. The `pixelfx` plugin includes the skill, effect library and
 rendering tools. Rendering requires Node.js 18 or newer. GIF and MP4 previews also use ffmpeg.
 
-To install from a local checkout, run these commands in the repository root.
+To install from a local checkout, run this command in the repository root:
 
 ```bash
-codex plugin marketplace add .
-codex plugin add pixelfx@pixelfx
+agy plugin install .
 ```
 
-For a GitHub install once the `codex` branch is published, use
-`codex plugin marketplace add SuitedRioter/pixelfx --ref codex` for the first command.
-Run `codex plugin list --marketplace pixelfx` to verify the installation. Open a new Codex chat and try one of these requests.
+For a GitHub install once the `antigravity` branch is published, run:
+
+```bash
+agy plugin install https://github.com/SuitedRioter/pixelfx/tree/antigravity
+```
+
+Run `agy plugin validate --strict .` to check the manifest and `agy plugin list` to verify the installation.
+Open a new Antigravity chat, invoke `/pixelfx`, or try one of these requests.
 
 - "Add a frost nova to my mage's ultimate."
 - "Make five takes on a coin pickup sparkle and show me the best two."

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "pixelfx",
+  "displayName": "pixelfx",
+  "version": "0.3.1",
+  "description": "Create and recolor pixel art effects, preview animations, and export sprite sheets for game engines.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Preview a frost nova and export it as a sprite sheet for Godot",
+    "Search the pixelfx library for fire and explosion effects",
+    "Create a new pixel art coin pickup sparkle effect and refine it frame by frame"
+  ],
+  "author": {
+    "name": "Patch",
+    "url": "https://patch.gg"
+  },
+  "homepage": "https://github.com/SuitedRioter/pixelfx/tree/antigravity#the-skill",
+  "repository": "https://github.com/SuitedRioter/pixelfx",
+  "license": "MIT",
+  "keywords": [
+    "pixel-art",
+    "vfx",
+    "effects",
+    "animation",
+    "sprite-sheet",
+    "gamedev",
+    "canvas",
+    "godot",
+    "unity",
+    "phaser"
+  ]
+}

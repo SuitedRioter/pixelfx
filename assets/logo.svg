@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" shape-rendering="crispEdges" role="img" aria-label="pixelfx">
+  <!-- Pixel-chamfered dark badge (~10% transparent margin, readable on light and dark themes) -->
+  <rect x="20" y="12" width="88" height="104" fill="#323248"/>
+  <rect x="12" y="20" width="104" height="88" fill="#323248"/>
+  <rect x="20" y="16" width="88" height="96" fill="#14141f"/>
+  <rect x="16" y="20" width="96" height="88" fill="#14141f"/>
+
+  <!-- Patch pixel mark -->
+  <rect x="36" y="44" width="48" height="48" fill="#ffffff"/>
+  <rect x="28" y="36" width="24" height="24" fill="#f53cd1"/>
+
+  <!-- Pixel VFX sparkle accent -->
+  <rect x="92" y="24" width="6" height="24" fill="#5ce6ff"/>
+  <rect x="83" y="33" width="24" height="6" fill="#5ce6ff"/>
+  <rect x="92" y="33" width="6" height="6" fill="#ffffff"/>
+  <rect x="76" y="24" width="6" height="6" fill="#ffcf4a"/>
+</svg>
